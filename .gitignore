@@ -1,0 +1,9 @@
+# re-creatable or noisy files
+html/
+pages/
+errors.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.png
+*.tmp
